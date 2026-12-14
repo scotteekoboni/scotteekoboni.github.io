@@ -1,0 +1,72 @@
+{
+  "_howto": "This file drives the Tools and Ideas sections of the homepage. To add an idea, copy one entry in 'ideas' and edit it. Status options: idea, building, live. When an idea ships, move it to 'tools'.",
+  "tools": [
+    {
+      "id": "lead-capture",
+      "name": "Conference Lead Capture",
+      "tagline": "Photograph a badge, and Claude turns it into a routed, CRM-ready lead.",
+      "where": "Built and used in production at Limbs & Things",
+      "outcome": "Replaced $58K a year in lead-retrieval contracts; rolled out to the whole sales team",
+      "stack": ["Claude API (vision)", "Mobile web app", "CSV / CRM export"],
+      "status": "live",
+      "links": [
+        { "label": "Read the case study", "href": "#case-study" },
+        { "label": "Try the live demo", "href": "tools/lead-capture/" }
+      ]
+    },
+    {
+      "id": "grant-tracker",
+      "name": "Grant & Funding Tracker",
+      "tagline": "Finds the grants and funding sources an account can use to pay for a purchase, and tracks them through to the order.",
+      "where": "Built and used in production at Limbs & Things",
+      "outcome": "Adopted by the sales team; found new funding sources and shortened time to purchase",
+      "stack": ["Claude", "Territory planning", "Account research"],
+      "status": "live",
+      "links": []
+    }
+  ],
+  "ideas": [
+    {
+      "name": "Budget-Cycle Radar",
+      "kind": "Sales agent",
+      "pitch": "Stores each account's fiscal year and budget deadlines. Every week, an agent sends the five accounts to pitch now, before the money is allocated, with their latest news.",
+      "why": "CRMs track deals, not the customer's budget calendar. Missing a budget window costs a year.",
+      "status": "idea"
+    },
+    {
+      "name": "Interactive ROI Calculator",
+      "kind": "Buyer-facing tool",
+      "pitch": "A page you share by link. The buyer enters their own numbers and gets a payback chart and a one-page PDF to forward to finance.",
+      "why": "The champion has to sell the purchase internally. Numbers the buyer typed in themselves carry more weight than a vendor's spreadsheet.",
+      "status": "idea"
+    },
+    {
+      "name": "Account-Signal Watcher",
+      "kind": "Sales agent",
+      "pitch": "Checks target accounts every day for new leaders, funding, expansions and job posts, then drafts a timely outreach email for each signal.",
+      "why": "Turns 'checking in' emails into ones with a real reason to reach out, and runs while you sleep.",
+      "status": "idea"
+    },
+    {
+      "name": "Silent-Deal Follow-Up Agent",
+      "kind": "Sales agent",
+      "pitch": "Finds open threads where the customer hasn't replied in a set number of days and writes a follow-up that knows the context, as a draft for you to approve.",
+      "why": "Deals rarely die from a no. They die from silence nobody followed up on.",
+      "status": "idea"
+    },
+    {
+      "name": "Job-Fit Radar",
+      "kind": "Job-search agent",
+      "pitch": "Pulls new postings every day, scores each one against my resume and criteria, and sends the top three with the reasons why.",
+      "why": "Job alerts match keywords. This scores fit the way a recruiter would.",
+      "status": "idea"
+    },
+    {
+      "name": "Application Pipeline Tracker",
+      "kind": "Job-search agent",
+      "pitch": "A live board of every application (stage, recruiter, next step, follow-up date) that fills itself from email and reminds me when a follow-up is due.",
+      "why": "A job search is a sales pipeline. It deserves the same discipline.",
+      "status": "idea"
+    }
+  ]
+}
