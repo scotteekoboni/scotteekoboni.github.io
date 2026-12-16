@@ -135,8 +135,8 @@
 
 <section id="ideas" class="alt"><div class="wrap">
   <div class="kicker">Next builds</div>
-  <h2 id="ideaCount">Tools designed and ready to build</h2>
-  <p class="section-lede">Each one is designed down to the screen, with fictional data. The bar: it has to do something a plain AI chat can't. It runs on a schedule, remembers state, connects to your systems, or gives the buyer something to use. Tap any screen to see it full size.</p>
+  <h2 id="ideaCount">Tools I'd build next</h2>
+  <p class="section-lede">Each one fixes a problem I ran into in the field. Once set up, each runs on its own: on a schedule, inside the CRM and email the team already uses. The screens are designs with made-up data.</p>
   <div id="ideaGroups"></div>
 </div></section>
 
@@ -216,20 +216,24 @@ document.addEventListener('click', e => {
         </dl>
       </article>`).join('');
 
-    document.getElementById('ideaCount').textContent =
-      `${data.ideas.length} tools designed and ready to build`;
-    document.getElementById('ideaGroups').innerHTML = `<div class="ideas">${data.ideas.map(i => `
-          <article class="idea">
-            <a class="shot-link" href="tools/concepts/#${slug(i.name)}" data-track="concept-${slug(i.name)}" aria-label="Open the ${esc(i.name)} screen full size">
-              <img src="assets/img/concepts/${slug(i.name)}.jpg" alt="Concept screen: ${esc(i.name)}" width="1200" height="700" loading="lazy">
-            </a>
-            <span class="kind">${esc(i.group)}</span>
-            <h4>${esc(i.name)}</h4>
-            <p class="prob">${esc(i.problem)}</p>
-            <p>${esc(i.how)}</p>
-            <div class="why"><b>Why not just a chat:</b> ${esc(i.edge)}</div>
-            <a class="demo-link" href="mailto:scottguido55@gmail.com?subject=${encodeURIComponent('Demo request: ' + i.name)}" data-track="demo-request-${slug(i.name)}">Email me for a demo →</a>
-          </article>`).join('')}</div>`;
+    document.getElementById('ideaCount').textContent = `${data.ideas.length} tools I'd build next`;
+    document.getElementById('ideaGroups').innerHTML = data.ideas.map((i, n) => `
+      <article class="build">
+        <a class="build-shot" href="tools/concepts/#${slug(i.name)}" data-track="concept-${slug(i.name)}" aria-label="Open the ${esc(i.name)} screen full size">
+          <img src="assets/img/concepts/${slug(i.name)}.jpg" alt="Screen design: ${esc(i.name)}" width="1000" height="620" loading="lazy">
+        </a>
+        <div class="build-text">
+          <div class="build-top"><span class="build-num">${n + 1}</span><span class="pill">${esc(i.when)}</span></div>
+          <h3>${esc(i.name)}</h3>
+          <p class="build-tag">${esc(i.tagline)}</p>
+          <p class="build-label">The problem</p>
+          <p>${esc(i.problem)}</p>
+          <p class="build-label">How it works</p>
+          <ol>${i.steps.map(st => `<li>${esc(st)}</li>`).join('')}</ol>
+          <p class="build-out"><b>Result:</b> ${esc(i.outcome)}</p>
+          <a class="demo-link" href="mailto:scottguido55@gmail.com?subject=${encodeURIComponent('Demo request: ' + i.name)}" data-track="demo-request-${slug(i.name)}">Email me for a demo →</a>
+        </div>
+      </article>`).join('');
   } catch (e) {
     document.getElementById('ideaGroups').innerHTML = '<p>Ideas could not load. Please refresh.</p>';
   }

@@ -18,7 +18,7 @@ Live at **https://scotteekoboni.github.io**.
 
 Edit `data/projects.json`:
 
-- **New idea:** copy any entry in `"ideas"` and change the text. `group` is one of: Find pipeline, Move deals, Help buyers buy, Job search (a new group name creates a new section). Each idea gets an "Email me for a demo" button automatically, and the headline count updates itself. Add its screen as a `<section class="shot" id="<slug-of-name>">` in `tools/concepts/index.html` and a matching screenshot at `assets/img/concepts/<slug-of-name>.jpg` (1200x700).
+- **New idea:** copy an entry in `"ideas"` (name, tagline, when, problem, three steps, outcome). Add its screen as a `<section class="shot" id="<slug-of-name>">` in `tools/concepts/index.html` and a screenshot at `assets/img/concepts/<slug-of-name>.jpg` (1000x620). The count and the "Email me for a demo" button update automatically.
 - **New story:** copy an entry in `"stories"` (company, title, situation, action, result).
 
 Commit to `master` and GitHub Pages republishes in about a minute.

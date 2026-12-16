@@ -1,5 +1,5 @@
 {
-  "_howto": "Drives the Stories and Ideas sections of the homepage. To add an item, copy an entry and edit it. Idea groups: 'Find pipeline', 'Move deals', 'Help buyers buy', 'Job search'. Every idea card gets an 'Email me for a demo' button automatically. 'quarters' drives the quota chart (target and actual invoiced sales, Southwest territory).",
+  "_howto": "Drives the quota chart, Stories and Next builds sections. To add an idea, copy an entry in 'ideas' (name, tagline, when, problem, steps[3], outcome) and add a matching screen to tools/concepts/index.html plus a screenshot at assets/img/concepts/<slug-of-name>.jpg.",
   "quarters": [
     {
       "label": "Q3 2025",
@@ -47,81 +47,76 @@
   ],
   "ideas": [
     {
-      "group": "Find pipeline",
       "name": "Pre-Show Meeting Planner",
-      "problem": "Most conference meetings happen by chance at the booth.",
-      "how": "Before a show, an agent matches the attendee and exhibitor lists against the CRM, ranks who to meet, and drafts invites.",
-      "edge": "Pairs with BadgeScan: plan the show, then capture it."
+      "tagline": "Books your best meetings before the conference starts.",
+      "when": "Two weeks before each show",
+      "problem": "At a big conference, most conversations happen with whoever walks past the booth. The buyers who matter most are often there too, but nobody knew to book time with them.",
+      "steps": [
+        "Load the conference attendee list.",
+        "It checks every name against your CRM and ranks them: open deals first, then target accounts with no contact yet.",
+        "It writes a personal meeting invite for each top contact. You review and send."
+      ],
+      "outcome": "You arrive with meetings booked with the people most likely to buy, instead of hoping they stop by."
     },
     {
-      "group": "Find pipeline",
-      "name": "Account-Signal Watcher",
-      "problem": "\"Just checking in\" emails get ignored.",
-      "how": "Checks target accounts daily for new leaders, funding, expansions and job posts, and drafts outreach tied to each signal.",
-      "edge": "Runs on a schedule. A chat only knows what you paste in."
+      "name": "Trade Show Scorecard",
+      "tagline": "Shows which conferences actually turned into revenue.",
+      "when": "Updates monthly",
+      "problem": "Companies spend tens of thousands of dollars per show, but nobody connects the badge scans to deals that close months later. So the same shows get booked every year out of habit.",
+      "steps": [
+        "Pulls every lead captured at each show (from BadgeScan).",
+        "Follows those contacts in the CRM for 12 months: meetings, deals, closed revenue.",
+        "Ranks shows by revenue per dollar spent and recommends which to keep, cut or try."
+      ],
+      "outcome": "Next year's trade-show budget is set by results, not habit."
     },
     {
-      "group": "Find pipeline",
       "name": "Budget-Cycle Radar",
-      "problem": "Miss a buyer's budget window and the deal waits a year.",
-      "how": "Stores each account's fiscal year and budget dates. Every week it names the five accounts to pitch now.",
-      "edge": "Remembers every account's calendar. CRMs track deals, not budgets."
+      "tagline": "Tells you when each customer decides next year's budget, so you pitch before the money is spoken for.",
+      "when": "Every Monday",
+      "problem": "Hospitals and schools set spending once a year, months before their fiscal year starts. Pitch after that window and even a buyer who loves you has to wait a year.",
+      "steps": [
+        "Stores each account's fiscal year and budget-request deadline.",
+        "Every Monday it flags the accounts whose budget window is open now.",
+        "Tells you exactly what to do: who to call, what they need to submit, and by when."
+      ],
+      "outcome": "Deals make it into the budget on time instead of slipping a year."
     },
     {
-      "group": "Move deals",
-      "name": "Silent-Deal Follow-Up Agent",
-      "problem": "Deals rarely die from a no. They die from silence.",
-      "how": "Finds threads where the buyer hasn't replied in X days and writes a follow-up that knows the history, saved as a draft.",
-      "edge": "Watches the inbox for you. Nothing to remember."
+      "name": "Buying-Signal Alerts",
+      "tagline": "Watches your accounts for news that means they may be ready to buy.",
+      "when": "Every morning",
+      "problem": "A new department head, a new building, a grant award: each is a perfect reason to call. Reps rarely see them in time, because nobody can check 60 accounts every day.",
+      "steps": [
+        "Every morning it checks news, job posts, grant awards and leadership changes for your target accounts.",
+        "Keeps only the signals that matter for what you sell.",
+        "Drafts a short email that mentions the news and saves it to your drafts."
+      ],
+      "outcome": "Outreach with a real reason behind it, sent the week the news breaks."
     },
     {
-      "group": "Move deals",
-      "name": "Call-to-CRM Agent",
-      "problem": "Notes from calls never make it into the CRM.",
-      "how": "Turns a call recording into updated CRM fields, next steps and a follow-up email draft.",
-      "edge": "Writes straight into the systems the team already uses."
+      "name": "Lost-Deal Win-Back",
+      "tagline": "Finds old lost deals that are worth reopening now.",
+      "when": "Every quarter",
+      "problem": "Most lost deals aren't lost to a competitor. The timing was wrong: no budget, the wrong person, a bad quarter. Months later things change, but nobody goes back to look.",
+      "steps": [
+        "Reviews deals lost 6 to 24 months ago and why each was lost.",
+        "Checks what has changed since: new budget year, new leader, grant awarded, competitor contract ending.",
+        "Lists the deals worth reopening, with a drafted note for each."
+      ],
+      "outcome": "New pipeline from accounts that already know you."
     },
     {
-      "group": "Move deals",
-      "name": "RFP & Security Questionnaire Responder",
-      "problem": "Health-system vendor forms take days and repeat the same questions.",
-      "how": "Drafts answers from a library of approved past answers and flags anything new for review.",
-      "edge": "Learns from every approved answer, so each form is faster."
-    },
-    {
-      "group": "Help buyers buy",
-      "name": "Interactive ROI Calculator",
-      "problem": "The champion has to sell the purchase inside their own organization.",
-      "how": "A page shared by link. The buyer enters their own numbers and gets a payback chart and a one-page PDF for finance.",
-      "edge": "The buyer's own numbers carry more weight than a vendor's spreadsheet."
-    },
-    {
-      "group": "Help buyers buy",
-      "name": "Value-Analysis Packet Builder",
-      "problem": "Hospital purchases stall in value-analysis committees waiting on paperwork.",
-      "how": "Assembles the committee packet (clinical evidence, cost comparison, contract terms) from product data and the account's own forms.",
-      "edge": "Speeds up the slowest step in hospital purchasing."
-    },
-    {
-      "group": "Help buyers buy",
-      "name": "Mutual Action Plan Page",
-      "problem": "Close dates slip because next steps live in the rep's head.",
-      "how": "A shared page with each step, owner and date, kept up to date from email and the CRM.",
-      "edge": "Both sides see the same plan, and it updates itself."
-    },
-    {
-      "group": "Job search",
-      "name": "Job-Fit Radar",
-      "problem": "Job alerts match keywords, not fit.",
-      "how": "Pulls new postings every day, scores each against my resume and criteria, and sends the top three with the reasons why.",
-      "edge": "Scores fit the way a recruiter would, every morning."
-    },
-    {
-      "group": "Job search",
-      "name": "Application Pipeline Tracker",
-      "problem": "A job search is a sales pipeline without a CRM.",
-      "how": "A live board of every application that fills itself from email and reminds me when a follow-up is due.",
-      "edge": "Same discipline as a sales pipeline, with no data entry."
+      "name": "Buyer ROI Calculator",
+      "tagline": "A link the buyer uses to prove the purchase pays for itself.",
+      "when": "Shared by link",
+      "problem": "Your contact may love the product, but finance makes the call, and finance doesn't trust a vendor's spreadsheet.",
+      "steps": [
+        "Send the buyer a link.",
+        "They enter their own numbers (staff, hours, costs) and watch the payback chart update.",
+        "One click makes a one-page PDF they can forward to finance."
+      ],
+      "outcome": "Your champion walks into the budget meeting with numbers they own."
     }
   ]
 }
