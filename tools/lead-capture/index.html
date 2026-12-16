@@ -107,6 +107,8 @@
   .back:hover{color:#fff}
   [hidden]{display:none!important}
 </style>
+<!-- Visitor stats: GoatCounter (no cookies). Dashboard: https://scottguidoboni.goatcounter.com -->
+<script data-goatcounter="https://scottguidoboni.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="app">
@@ -556,6 +558,22 @@
   }
   renderBanner(); updateCount();
   const v = new URLSearchParams(location.search).get('view'); if (v) show(v);
+})();
+</script>
+<script>
+// Demo usage events for GoatCounter (anonymous counts only).
+(() => {
+  const track = name => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'demo/' + name, title: name, event: true }); };
+  document.addEventListener('click', e => {
+    const t = e.target;
+    if (t.closest('nav.tabs button')) track('tab-' + t.closest('nav.tabs button').dataset.view);
+    else if (t.closest('#samples button')) track('sample-badge');
+    else if (t.closest('#exportRows button, #exportRows a')) track('export-territory');
+    else if (t.closest('#exportAll')) track('export-all');
+    else if (t.closest('#openSettings')) track('settings');
+  }, true);
+  document.addEventListener('submit', () => track('save-lead'), true);
+  document.addEventListener('change', e => { if (e.target.id === 'photo' && e.target.files.length) track('own-photo'); }, true);
 })();
 </script>
 </body>

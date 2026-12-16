@@ -12,18 +12,20 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f172a'/><text x='16' y='21' text-anchor='middle' font-family='Arial' font-weight='700' font-size='13' fill='white'>SG</text></svg>">
 <link rel="stylesheet" href="assets/css/site.css">
+<!-- Visitor stats: GoatCounter (no cookies). Dashboard: https://scottguidoboni.goatcounter.com -->
+<script data-goatcounter="https://scottguidoboni.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 
 <nav class="nav"><div class="wrap">
   <a class="brand" href="#"><span class="mark">SG</span>Scott Guidoboni</a>
   <ul>
-    <li><a href="#case-study">Case study</a></li>
-    <li><a href="#tools">Tools</a></li>
-    <li><a href="#ideas">Ideas</a></li>
-    <li><a href="#about">About</a></li>
+    <li><a href="#built" data-track="nav-built">Tools</a></li>
+    <li><a href="#stories" data-track="nav-stories">Stories</a></li>
+    <li><a href="#ideas" data-track="nav-ideas">Ideas</a></li>
+    <li><a href="#about" data-track="nav-about">About</a></li>
   </ul>
-  <a class="btn sm dark cta" href="#contact">Get in touch</a>
+  <a class="btn sm dark cta" href="#contact" data-track="nav-contact">Get in touch</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -31,10 +33,10 @@
     <div>
       <span class="eyebrow">Healthcare sales · AI sales tools</span>
       <h1>I sell complex healthcare technology, and I <em>build the tools</em> that help sales teams sell it.</h1>
-      <p class="lede">Over five years I've closed deals with hospitals, health systems and medical schools. When a process slows the team down, I build the fix with Claude and roll it out to the team.</p>
+      <p class="lede">Five years selling to hospitals, health systems and medical schools. When a process slows the team down, I build the fix with Claude.</p>
       <div class="actions">
-        <a class="btn primary" href="#case-study">See the lead-capture case study</a>
-        <a class="btn" href="tools/lead-capture/">Try the live demo →</a>
+        <a class="btn primary" href="#built" data-track="hero-case-study">See what I've built</a>
+        <a class="btn" href="tools/lead-capture/" data-track="hero-demo">Try the live demo →</a>
       </div>
     </div>
     <div class="hero-visual">
@@ -46,88 +48,82 @@
 
   <div class="stats">
     <div class="stat"><b>142%</b><span>of quota in 2025 ($2.03M on $1.43M)</span></div>
-    <div class="stat"><b>$58K</b><span>a year in lead-retrieval contracts replaced by my app</span></div>
-    <div class="stat"><b>500+</b><span>accounts across a six-state territory</span></div>
-    <div class="stat"><b>2</b><span>tools I built with Claude, both adopted by the whole sales team</span></div>
+    <div class="stat"><b>$58K / yr</b><span>in vendor contracts my app replaced</span></div>
+    <div class="stat"><b>27%</b><span>of annual pipeline from trade shows I chose and worked</span></div>
   </div>
 </div></header>
 
-<section id="case-study" class="alt"><div class="wrap">
-  <div class="cs-head">
-    <div>
-      <div class="kicker">Case study</div>
-      <h2>BadgeScan: conference lead capture, rebuilt with Claude</h2>
-      <p class="section-lede" style="margin-bottom:0">Trade shows filled our pipeline, but the tools to capture leads there were expensive, clunky and rented by the show. I built a replacement that runs on any rep's phone.</p>
+<section id="built" class="alt"><div class="wrap">
+  <div class="kicker">Tools I've built</div>
+  <h2>Built in the field, adopted by the team</h2>
+  <p class="section-lede">Both started as a slow step in my own sales process at Limbs &amp; Things (medical simulation). Both were rolled out to the whole sales team.</p>
+
+  <!-- Case study 1 -->
+  <article class="case" id="case-study">
+    <div class="case-head">
+      <h3>1. BadgeScan: conference lead capture</h3>
+      <span class="status s-live">In use</span>
     </div>
-    <div class="cs-meta">
-      <div><b>Company</b>Limbs &amp; Things (medical simulation)</div>
-      <div><b>My role</b>Regional Account Manager, builder</div>
-      <div><b>Built with</b>Claude, Claude API (vision)</div>
-      <div><b>Users</b>The whole sales team</div>
+    <div class="psr">
+      <div class="card"><span class="tag p">Problem</span>
+        <p>About $60K a year on rented lead scanners, then hours after each show splitting the spreadsheet by territory.</p></div>
+      <div class="card"><span class="tag s">Built</span>
+        <p>A phone app: photograph a badge, Claude reads it, the rep adds notes, and the lead is routed to the right territory.</p></div>
+      <div class="card"><span class="tag r">Result</span>
+        <p><b>$58K a year</b> in contracts canceled. Rolled out team-wide, and I presented it at the quarterly sales meeting.</p></div>
     </div>
-  </div>
 
-  <div class="psr">
-    <div class="card"><span class="tag p">Problem</span>
-      <p>The company spent nearly <b>$60,000 a year</b> on conference lead-retrieval software and scanners. After every show, someone spent hours splitting the exported spreadsheet by territory and sending pieces to each rep. Nobody thought it was fixable.</p></div>
-    <div class="card"><span class="tag s">What I built</span>
-      <p>A mobile app that:</p>
-      <ul><li>photographs a badge</li><li>uses Claude to read the name, title and organization</li><li>looks up the person's email and phone</li><li>logs the rep's notes</li><li>routes the lead to the right territory, ready to export</li></ul></div>
-    <div class="card"><span class="tag r">Result</span>
-      <p>The company rolled it out to the <b>entire sales team</b>, canceled the vendor contracts, and had me present it to the full sales organization at the quarterly sales meeting.</p></div>
-  </div>
+    <div class="how">
+      <figure><div class="phone sm"><img src="assets/img/app-scan.png" alt="Scan screen" width="390" height="844" loading="lazy"></div>
+        <figcaption><span class="num">1</span><b>Snap the badge</b></figcaption></figure>
+      <figure><div class="phone sm"><img src="assets/img/app-reading.png" alt="Claude reading the badge" width="390" height="844" loading="lazy"></div>
+        <figcaption><span class="num">2</span><b>Claude reads it</b></figcaption></figure>
+      <figure><div class="phone sm"><img src="assets/img/app-notes.png" alt="Lead card with interest, next step and notes" width="390" height="844" loading="lazy"></div>
+        <figcaption><span class="num">3</span><b>Add notes</b></figcaption></figure>
+      <figure><div class="phone sm"><img src="assets/img/app-export.png" alt="Export by territory" width="390" height="844" loading="lazy"></div>
+        <figcaption><span class="num">4</span><b>Export by territory</b></figcaption></figure>
+    </div>
+    <p class="swipe-hint">Swipe to see each step →</p>
 
-  <h3 style="text-align:center;margin-bottom:32px">How it works</h3>
-  <div class="how">
-    <figure><div class="phone sm"><img src="assets/img/app-scan.png" alt="Scan screen" width="390" height="844" loading="lazy"></div>
-      <figcaption><span class="num">1</span><b>Snap the badge</b><span>Any phone camera works, with no scanner rental and no app store install.</span></figcaption></figure>
-    <figure><div class="phone sm"><img src="assets/img/app-reading.png" alt="Claude reading the badge" width="390" height="844" loading="lazy"></div>
-      <figcaption><span class="num">2</span><b>Claude reads it</b><span>Name, title, organization and location come straight off the badge photo, then email and phone are looked up.</span></figcaption></figure>
-    <figure><div class="phone sm"><img src="assets/img/app-notes.png" alt="Lead card with interest, next step and notes" width="390" height="844" loading="lazy"></div>
-      <figcaption><span class="num">3</span><b>Add the context</b><span>One tap each for interest and next step, plus a quick note, while the conversation is fresh.</span></figcaption></figure>
-    <figure><div class="phone sm"><img src="assets/img/app-export.png" alt="Export by territory" width="390" height="844" loading="lazy"></div>
-      <figcaption><span class="num">4</span><b>Routed by territory</b><span>Every lead is tagged to its rep. Each territory exports its own clean file, so nobody splits spreadsheets by hand.</span></figcaption></figure>
-  </div>
+    <div class="cs-foot">
+      <p><b>Try it.</b> A clean rebuild with fictional badges. The original belongs to Limbs &amp; Things.</p>
+      <a class="btn primary" href="tools/lead-capture/" data-track="case-demo">Open the live demo →</a>
+    </div>
+  </article>
 
-  <figure class="diagram" aria-label="Diagram: badge photo to Claude vision to lead card to contact lookup to territory routing to CRM-ready export">
-    <svg viewBox="0 0 1040 170" font-family="-apple-system,Segoe UI,Inter,Arial,sans-serif">
-      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
-      <g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">
-        <rect x="10" y="40" width="150" height="76" rx="14" fill="#fff" stroke="#cbd5e1"/><text x="85" y="74">Badge photo</text><text x="85" y="96" font-size="12" font-weight="500" fill="#64748b">rep's phone</text>
-        <rect x="216" y="40" width="150" height="76" rx="14" fill="#0f766e"/><text x="291" y="74" fill="#fff">Claude vision</text><text x="291" y="96" font-size="12" font-weight="500" fill="#ccfbf1">reads the badge</text>
-        <rect x="422" y="40" width="150" height="76" rx="14" fill="#fff" stroke="#cbd5e1"/><text x="497" y="74">Lead card</text><text x="497" y="96" font-size="12" font-weight="500" fill="#64748b">notes · interest · next step</text>
-        <rect x="628" y="40" width="150" height="76" rx="14" fill="#fff" stroke="#cbd5e1"/><text x="703" y="74">Contact lookup</text><text x="703" y="96" font-size="12" font-weight="500" fill="#64748b">email · phone</text>
-        <rect x="834" y="40" width="196" height="76" rx="14" fill="#0f172a"/><text x="932" y="74" fill="#fff">Routed by territory</text><text x="932" y="96" font-size="12" font-weight="500" fill="#cbd5e1">per-rep CSV · CRM import</text>
-      </g>
-      <g stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"><path d="M162 78H212"/><path d="M368 78H418"/><path d="M574 78H624"/><path d="M780 78H830"/></g>
-      <text x="520" y="152" text-anchor="middle" font-size="13" fill="#64748b">Replaces rented lead-retrieval scanners and the after-show spreadsheet splitting</text>
-    </svg>
-  </figure>
-
-  <div class="results">
-    <div class="result"><b>$58K / yr</b><span>in lead-retrieval contracts canceled</span></div>
-    <div class="result"><b>Team-wide</b><span>rolled out to the entire sales team</span></div>
-    <div class="result"><b>Presented</b><span>to the full sales organization at the quarterly sales meeting</span></div>
-  </div>
-
-  <div class="cs-foot">
-    <p><b>Try it yourself.</b> The original belongs to Limbs &amp; Things, so this demo is a clean rebuild with fictional badges and data. Pick a sample badge, or add your own Claude API key to read real badge photos.</p>
-    <a class="btn primary" href="tools/lead-capture/">Open the live demo →</a>
-  </div>
+  <!-- Case study 2 -->
+  <article class="case" id="grant-tracker">
+    <div class="case-head">
+      <h3>2. Grant &amp; Funding Tracker</h3>
+      <span class="status s-live">In use</span>
+    </div>
+    <div class="psr">
+      <div class="card"><span class="tag p">Problem</span>
+        <p>Many buyers needed outside funding to purchase. Finding grants that fit each account meant searching by hand, so it rarely happened.</p></div>
+      <div class="card"><span class="tag s">Built</span>
+        <p>A Claude-powered tracker that matches open grants and funding programs to accounts and tracks their deadlines.</p></div>
+      <div class="card"><span class="tag r">Result</span>
+        <p>Adopted by the sales team. Found new funding sources and <b>shortened time to purchase</b>.</p></div>
+    </div>
+    <div class="cs-foot">
+      <p><b>Want to see it?</b> I'll walk you through it live.</p>
+      <a class="btn primary" href="mailto:scottguido55@gmail.com?subject=Demo%20request%3A%20Grant%20%26%20Funding%20Tracker" data-track="demo-request-grant-tracker">Email me for a demo</a>
+    </div>
+  </article>
 </div></section>
 
-<section id="tools"><div class="wrap">
-  <div class="kicker">Tools I've built</div>
-  <h2>Built in the field, used by the team</h2>
-  <p class="section-lede">Each tool started as a slow step in my own sales process. I built it with Claude, proved it in my territory, and the team adopted it.</p>
-  <div class="tools" id="toolGrid"></div>
+<section id="stories"><div class="wrap">
+  <div class="kicker">Sales stories</div>
+  <h2>Deals behind the numbers</h2>
+  <p class="section-lede">Three from the field: what the situation was, what I did, and what happened.</p>
+  <div class="stories" id="storyGrid"></div>
 </div></section>
 
 <section id="ideas" class="alt"><div class="wrap">
-  <div class="kicker">Ideas in progress</div>
-  <h2>What I'm building next</h2>
-  <p class="section-lede">My bar: each idea has to do something a plain chat with an AI can't. It runs on a schedule, remembers state, pulls from several sources, or gives the buyer something to use themselves.</p>
-  <div class="ideas" id="ideaGrid"></div>
+  <div class="kicker">Ideas pipeline</div>
+  <h2 id="ideaCount">What I'd build next</h2>
+  <p class="section-lede">The bar for each idea: it has to do something a plain AI chat can't. It runs on a schedule, remembers state, connects to your systems, or gives the buyer something to use themselves.</p>
+  <div id="ideaGroups"></div>
 </div></section>
 
 <section id="about"><div class="wrap">
@@ -135,60 +131,79 @@
     <div>
       <div class="kicker">About</div>
       <h2>An engineer who went into sales</h2>
-      <p>I trained as a biomedical engineer (B.S. Purdue, M.Eng. UC Berkeley). I co-founded an at-home stroke rehabilitation startup, then moved into medical device sales: spine and trauma implants, aesthetics capital equipment, engineering services for MedTech companies, and clinical simulation.</p>
-      <p>Every product I've sold was new to the buyer, so every sale started with teaching. Building tools comes from the same place. I learn how something works, then find where it can save a team real time and money.</p>
-      <p><b>Tools:</b> Salesforce, HubSpot, Claude, SQL, Python.</p>
+      <p>B.S. Biomedical Engineering (Purdue), M.Eng. Bioengineering (UC Berkeley). I co-founded a digital-health startup, then sold spine and trauma implants, aesthetics capital equipment, engineering services and clinical simulation.</p>
+      <p>Every product I've sold was new to the buyer, so every sale started with teaching. Building tools comes from the same habit: learn how something works, then find where it saves a team time and money.</p>
     </div>
     <ol class="timeline">
-      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 142% of quota in 2025 · built BadgeScan and the grant tracker</span></li>
-      <li><b>Business Development Engineer, Second Order Effects</b><span>2023–2025 · $2.4M+ new business, $2.1M renewals</span></li>
-      <li><b>Territory Manager, Venus Concept</b><span>2022 · exceeded weekly quota by 200%+</span></li>
-      <li><b>Associate Sales Consultant, Nerves &amp; Bones</b><span>2021–2022 · opened Virginia, secured a $1M+ hospital account</span></li>
-      <li><b>Co-founder, AgeLess AI</b><span>2019–2021 · at-home stroke rehab software, $25K in funding</span></li>
+      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 142% of quota · built BadgeScan and the grant tracker</span></li>
+      <li><b>Business Development Engineer, Second Order Effects</b><span>2023–2025 · $2.4M+ revenue, $2.1M in renewals</span></li>
+      <li><b>Territory Manager, Venus Concept</b><span>2022 · 200%+ of weekly quota</span></li>
+      <li><b>Associate Sales Consultant, Nerves &amp; Bones</b><span>2021–2022 · opened Virginia, $1M+ account</span></li>
+      <li><b>Co-founder, AgeLess AI</b><span>2019–2021 · digital-health startup</span></li>
     </ol>
   </div>
 </div></section>
 
 <section id="contact" style="padding-top:0"><div class="wrap">
   <div class="contact">
-    <div><h2>Let's talk</h2><p>I'm looking for my next sales role, ideally where building tools like these makes a team better.</p></div>
+    <div><h2>Let's talk</h2><p>I'm looking for my next sales role, ideally where building tools like these makes the team better.</p></div>
     <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a class="btn primary" href="mailto:scottguido55@gmail.com">Email me</a>
-      <a class="btn dark" href="https://www.linkedin.com/in/scottguidoboni" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn primary" href="mailto:scottguido55@gmail.com" data-track="contact-email">Email me</a>
+      <a class="btn dark" href="https://www.linkedin.com/in/scottguidoboni" target="_blank" rel="noopener" data-track="contact-linkedin">LinkedIn</a>
     </div>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  <span>© <span id="yr">2026</span> Scott Guidoboni. Demo data is fictional.</span>
+  <span>© <span id="yr">2026</span> Scott Guidoboni. Demo data is fictional. Anonymous, cookie-free visit stats.</span>
   <span>Earlier work: <a href="squatDeploy/">squat-form tracker with ML (2020)</a> · <a href="legacy/posenet/">PoseNet experiment</a></span>
 </div></footer>
 
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Click tracking: any element with data-track="name" is counted as an event in GoatCounter.
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-track]');
+  if (!el || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({ path: 'click/' + el.dataset.track, title: el.textContent.trim().slice(0, 80), event: true });
+});
+
 (async () => {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const label = { live:'In use', building:'Building', idea:'Idea' };
+  const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   try {
     const data = await (await fetch('data/projects.json', { cache:'no-cache' })).json();
-    document.getElementById('toolGrid').innerHTML = data.tools.map(t => `
-      <article class="tool" id="tool-${esc(t.id)}">
-        <div class="top"><h3>${esc(t.name)}</h3><span class="status s-${esc(t.status)}">${label[t.status] || esc(t.status)}</span></div>
-        <p>${esc(t.tagline)}</p>
-        <div class="where">${esc(t.where)}</div>
-        <div class="outcome">${esc(t.outcome)}</div>
-        <div class="pills">${(t.stack||[]).map(s => `<span class="pill">${esc(s)}</span>`).join('')}</div>
-        ${t.links && t.links.length ? `<div class="links">${t.links.map((l,i) => `<a class="btn sm ${i===t.links.length-1?'primary':''}" href="${esc(l.href)}">${esc(l.label)}</a>`).join('')}</div>` : `<div class="links"><span class="where">Write-up and demo coming soon</span></div>`}
+
+    document.getElementById('storyGrid').innerHTML = data.stories.map(s => `
+      <article class="story">
+        <span class="kind">${esc(s.company)}</span>
+        <h3>${esc(s.title)}</h3>
+        <dl>
+          <dt>Situation</dt><dd>${esc(s.situation)}</dd>
+          <dt>What I did</dt><dd>${esc(s.action)}</dd>
+          <dt>Result</dt><dd class="res">${esc(s.result)}</dd>
+        </dl>
       </article>`).join('');
-    document.getElementById('ideaGrid').innerHTML = data.ideas.map(i => `
-      <article class="idea">
-        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="kind">${esc(i.kind)}</span><span class="status s-${esc(i.status)}">${label[i.status] || esc(i.status)}</span></div>
-        <h3>${esc(i.name)}</h3>
-        <p>${esc(i.pitch)}</p>
-        <div class="why">${esc(i.why)}</div>
-      </article>`).join('');
+
+    const groups = [...new Set(data.ideas.map(i => i.group))];
+    document.getElementById('ideaCount').textContent =
+      `${data.ideas.length} tools I'd build next, in ${groups.length} areas`;
+    document.getElementById('ideaGroups').innerHTML = groups.map(g => `
+      <div class="idea-group">
+        <h3 class="group-title">${esc(g)}</h3>
+        <div class="ideas">${data.ideas.filter(i => i.group === g).map(i => `
+          <article class="idea">
+            <h4>${esc(i.name)}</h4>
+            <p class="prob">${esc(i.problem)}</p>
+            <p>${esc(i.how)}</p>
+            <div class="why"><b>Why not just a chat:</b> ${esc(i.edge)}</div>
+            <a class="demo-link" href="mailto:scottguido55@gmail.com?subject=${encodeURIComponent('Demo request: ' + i.name)}" data-track="demo-request-${slug(i.name)}">Email me for a demo →</a>
+          </article>`).join('')}
+        </div>
+      </div>`).join('');
   } catch (e) {
-    document.getElementById('toolGrid').innerHTML = '<p>Projects could not load. Please refresh.</p>';
+    document.getElementById('ideaGroups').innerHTML = '<p>Ideas could not load. Please refresh.</p>';
   }
 })();
 </script>

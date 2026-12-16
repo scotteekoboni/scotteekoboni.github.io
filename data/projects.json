@@ -1,72 +1,105 @@
 {
-  "_howto": "This file drives the Tools and Ideas sections of the homepage. To add an idea, copy one entry in 'ideas' and edit it. Status options: idea, building, live. When an idea ships, move it to 'tools'.",
-  "tools": [
+  "_howto": "Drives the Stories and Ideas sections of the homepage. To add an item, copy an entry and edit it. Idea groups: 'Find pipeline', 'Move deals', 'Help buyers buy', 'Job search'. Every idea card gets an 'Email me for a demo' button automatically.",
+  "stories": [
     {
-      "id": "lead-capture",
-      "name": "Conference Lead Capture",
-      "tagline": "Photograph a badge, and Claude turns it into a routed, CRM-ready lead.",
-      "where": "Built and used in production at Limbs & Things",
-      "outcome": "Replaced $58K a year in lead-retrieval contracts; rolled out to the whole sales team",
-      "stack": ["Claude API (vision)", "Mobile web app", "CSV / CRM export"],
-      "status": "live",
-      "links": [
-        { "label": "Read the case study", "href": "#case-study" },
-        { "label": "Try the live demo", "href": "tools/lead-capture/" }
-      ]
+      "company": "Limbs & Things",
+      "title": "Largest single sale in territory history",
+      "situation": "A multi-department simulation purchase with medical education directors, simulation leads and C-suite administrators all involved.",
+      "action": "Mapped what each stakeholder needed, tied the proposal to their clinical-education goals, and timed it to their budget cycle.",
+      "result": "Closed the largest order the territory had seen. Finished 2025 at 142% of quota ($2.03M on $1.43M)."
     },
     {
-      "id": "grant-tracker",
-      "name": "Grant & Funding Tracker",
-      "tagline": "Finds the grants and funding sources an account can use to pay for a purchase, and tracks them through to the order.",
-      "where": "Built and used in production at Limbs & Things",
-      "outcome": "Adopted by the sales team; found new funding sources and shortened time to purchase",
-      "stack": ["Claude", "Territory planning", "Account research"],
-      "status": "live",
-      "links": []
+      "company": "Second Order Effects",
+      "title": "Built a lead engine from zero",
+      "situation": "An engineering consultancy selling to MedTech companies, with no repeatable way to find new clients.",
+      "action": "Built the lead-generation process from scratch and chose 9 trade shows to work, with outreach before and follow-up after each one.",
+      "result": "Shows produced 27% of annual pipeline. 17+ proposals in six months, sales cycles 45% shorter, $2.4M+ revenue across 24 accounts."
+    },
+    {
+      "company": "Nerves & Bones",
+      "title": "Opened a new state",
+      "situation": "A spine and trauma device distributor with no presence in Virginia.",
+      "action": "Gathered my own market data, cold-called surgeons, and earned their trust by covering cases in the OR.",
+      "result": "Won a $1M+ annual account and ranked top 5 in company sales for six months running."
     }
   ],
   "ideas": [
     {
-      "name": "Budget-Cycle Radar",
-      "kind": "Sales agent",
-      "pitch": "Stores each account's fiscal year and budget deadlines. Every week, an agent sends the five accounts to pitch now, before the money is allocated, with their latest news.",
-      "why": "CRMs track deals, not the customer's budget calendar. Missing a budget window costs a year.",
-      "status": "idea"
+      "group": "Find pipeline",
+      "name": "Pre-Show Meeting Planner",
+      "problem": "Most conference meetings happen by chance at the booth.",
+      "how": "Before a show, an agent matches the attendee and exhibitor lists against the CRM, ranks who to meet, and drafts invites.",
+      "edge": "Pairs with BadgeScan: plan the show, then capture it."
     },
     {
-      "name": "Interactive ROI Calculator",
-      "kind": "Buyer-facing tool",
-      "pitch": "A page you share by link. The buyer enters their own numbers and gets a payback chart and a one-page PDF to forward to finance.",
-      "why": "The champion has to sell the purchase internally. Numbers the buyer typed in themselves carry more weight than a vendor's spreadsheet.",
-      "status": "idea"
-    },
-    {
+      "group": "Find pipeline",
       "name": "Account-Signal Watcher",
-      "kind": "Sales agent",
-      "pitch": "Checks target accounts every day for new leaders, funding, expansions and job posts, then drafts a timely outreach email for each signal.",
-      "why": "Turns 'checking in' emails into ones with a real reason to reach out, and runs while you sleep.",
-      "status": "idea"
+      "problem": "\"Just checking in\" emails get ignored.",
+      "how": "Checks target accounts daily for new leaders, funding, expansions and job posts, and drafts outreach tied to each signal.",
+      "edge": "Runs on a schedule. A chat only knows what you paste in."
     },
     {
+      "group": "Find pipeline",
+      "name": "Budget-Cycle Radar",
+      "problem": "Miss a buyer's budget window and the deal waits a year.",
+      "how": "Stores each account's fiscal year and budget dates. Every week it names the five accounts to pitch now.",
+      "edge": "Remembers every account's calendar. CRMs track deals, not budgets."
+    },
+    {
+      "group": "Move deals",
       "name": "Silent-Deal Follow-Up Agent",
-      "kind": "Sales agent",
-      "pitch": "Finds open threads where the customer hasn't replied in a set number of days and writes a follow-up that knows the context, as a draft for you to approve.",
-      "why": "Deals rarely die from a no. They die from silence nobody followed up on.",
-      "status": "idea"
+      "problem": "Deals rarely die from a no. They die from silence.",
+      "how": "Finds threads where the buyer hasn't replied in X days and writes a follow-up that knows the history, saved as a draft.",
+      "edge": "Watches the inbox for you. Nothing to remember."
     },
     {
+      "group": "Move deals",
+      "name": "Call-to-CRM Agent",
+      "problem": "Notes from calls never make it into the CRM.",
+      "how": "Turns a call recording into updated CRM fields, next steps and a follow-up email draft.",
+      "edge": "Writes straight into the systems the team already uses."
+    },
+    {
+      "group": "Move deals",
+      "name": "RFP & Security Questionnaire Responder",
+      "problem": "Health-system vendor forms take days and repeat the same questions.",
+      "how": "Drafts answers from a library of approved past answers and flags anything new for review.",
+      "edge": "Learns from every approved answer, so each form is faster."
+    },
+    {
+      "group": "Help buyers buy",
+      "name": "Interactive ROI Calculator",
+      "problem": "The champion has to sell the purchase inside their own organization.",
+      "how": "A page shared by link. The buyer enters their own numbers and gets a payback chart and a one-page PDF for finance.",
+      "edge": "The buyer's own numbers carry more weight than a vendor's spreadsheet."
+    },
+    {
+      "group": "Help buyers buy",
+      "name": "Value-Analysis Packet Builder",
+      "problem": "Hospital purchases stall in value-analysis committees waiting on paperwork.",
+      "how": "Assembles the committee packet (clinical evidence, cost comparison, contract terms) from product data and the account's own forms.",
+      "edge": "Speeds up the slowest step in hospital purchasing."
+    },
+    {
+      "group": "Help buyers buy",
+      "name": "Mutual Action Plan Page",
+      "problem": "Close dates slip because next steps live in the rep's head.",
+      "how": "A shared page with each step, owner and date, kept up to date from email and the CRM.",
+      "edge": "Both sides see the same plan, and it updates itself."
+    },
+    {
+      "group": "Job search",
       "name": "Job-Fit Radar",
-      "kind": "Job-search agent",
-      "pitch": "Pulls new postings every day, scores each one against my resume and criteria, and sends the top three with the reasons why.",
-      "why": "Job alerts match keywords. This scores fit the way a recruiter would.",
-      "status": "idea"
+      "problem": "Job alerts match keywords, not fit.",
+      "how": "Pulls new postings every day, scores each against my resume and criteria, and sends the top three with the reasons why.",
+      "edge": "Scores fit the way a recruiter would, every morning."
     },
     {
+      "group": "Job search",
       "name": "Application Pipeline Tracker",
-      "kind": "Job-search agent",
-      "pitch": "A live board of every application (stage, recruiter, next step, follow-up date) that fills itself from email and reminds me when a follow-up is due.",
-      "why": "A job search is a sales pipeline. It deserves the same discipline.",
-      "status": "idea"
+      "problem": "A job search is a sales pipeline without a CRM.",
+      "how": "A live board of every application that fills itself from email and reminds me when a follow-up is due.",
+      "edge": "Same discipline as a sales pipeline, with no data entry."
     }
   ]
 }
