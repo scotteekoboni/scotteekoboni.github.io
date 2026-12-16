@@ -47,7 +47,7 @@
   </div>
 
   <div class="stats">
-    <div class="stat"><b>142%</b><span>of quota in 2025 ($2.03M on $1.43M)</span></div>
+    <div class="stat"><b>151%</b><span>of quota across my four quarters ($2.44M on $1.62M)</span></div>
     <div class="stat"><b>$58K / yr</b><span>in vendor contracts my app replaced</span></div>
     <div class="stat"><b>27%</b><span>of annual pipeline from trade shows I chose and worked</span></div>
   </div>
@@ -115,7 +115,21 @@
 <section id="stories"><div class="wrap">
   <div class="kicker">Sales stories</div>
   <h2>Deals behind the numbers</h2>
-  <p class="section-lede">Three from the field: what the situation was, what I did, and what happened.</p>
+  <p class="section-lede">Every quarter I owned the Southwest territory at Limbs &amp; Things, I finished over quota. Then three deals from the field.</p>
+
+  <figure class="quota" aria-labelledby="quotaTitle">
+    <div class="quota-head">
+      <h3 id="quotaTitle">Quota attainment by quarter</h3>
+      <span id="quotaTotal" class="quota-total"></span>
+      <span class="qkey"><i></i>100% of quota</span>
+    </div>
+    <div class="qchart" id="qchart" role="img"></div>
+    <details class="qtable"><summary>Show the numbers</summary>
+      <table><thead><tr><th>Quarter</th><th>Target</th><th>Actual</th><th>Attainment</th></tr></thead><tbody id="qrows"></tbody></table>
+    </details>
+    <figcaption>Invoiced sales against quarterly target, Southwest territory, Limbs &amp; Things. Source: quarterly bonus confirmation letters.</figcaption>
+  </figure>
+
   <div class="stories" id="storyGrid"></div>
 </div></section>
 
@@ -135,7 +149,7 @@
       <p>Every product I've sold was new to the buyer, so every sale started with teaching. Building tools comes from the same habit: learn how something works, then find where it saves a team time and money.</p>
     </div>
     <ol class="timeline">
-      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 142% of quota · built BadgeScan and the grant tracker</span></li>
+      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 151% of quota over four quarters · built BadgeScan and the grant tracker</span></li>
       <li><b>Business Development Engineer, Second Order Effects</b><span>2023–2025 · $2.4M+ revenue, $2.1M in renewals</span></li>
       <li><b>Territory Manager, Venus Concept</b><span>2022 · 200%+ of weekly quota</span></li>
       <li><b>Associate Sales Consultant, Nerves &amp; Bones</b><span>2021–2022 · opened Virginia, $1M+ account</span></li>
@@ -174,6 +188,22 @@ document.addEventListener('click', e => {
   const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   try {
     const data = await (await fetch('data/projects.json', { cache:'no-cache' })).json();
+
+    const q = data.quarters, pct = r => Math.round(100 * r.actual / r.target);
+    const k = n => '$' + Math.round(n / 1000) + 'K';
+    const max = Math.max(...q.map(pct), 100), scale = v => (100 * v / (max * 1.15)).toFixed(1) + '%';
+    const tA = q.reduce((a, r) => a + r.actual, 0), tT = q.reduce((a, r) => a + r.target, 0);
+    document.getElementById('quotaTotal').textContent = `${Math.round(100 * tA / tT)}% overall · $${(tA/1e6).toFixed(2)}M on $${(tT/1e6).toFixed(2)}M`;
+    const chart = document.getElementById('qchart');
+    chart.setAttribute('aria-label', 'Quota attainment: ' + q.map(r => `${r.label} ${pct(r)}%`).join(', '));
+    chart.innerHTML = `<div class="qline" style="bottom:${scale(100)}"></div>` + q.map(r => `
+      <div class="qcol" tabindex="0">
+        <div class="qbar" style="height:${scale(pct(r))}"><b>${pct(r)}%</b></div>
+        <div class="qtip">${esc(r.label)}: ${k(r.actual)} on ${k(r.target)} target</div>
+        <span class="qlab">${esc(r.label)}</span>
+      </div>`).join('');
+    document.getElementById('qrows').innerHTML = q.map(r => `<tr><td>${esc(r.label)}</td><td>$${r.target.toLocaleString()}</td><td>$${r.actual.toLocaleString()}</td><td>${pct(r)}%</td></tr>`).join('') +
+      `<tr class="tot"><td>Total</td><td>$${tT.toLocaleString()}</td><td>$${tA.toLocaleString()}</td><td>${Math.round(100*tA/tT)}%</td></tr>`;
 
     document.getElementById('storyGrid').innerHTML = data.stories.map(s => `
       <article class="story">

@@ -1,12 +1,34 @@
 {
-  "_howto": "Drives the Stories and Ideas sections of the homepage. To add an item, copy an entry and edit it. Idea groups: 'Find pipeline', 'Move deals', 'Help buyers buy', 'Job search'. Every idea card gets an 'Email me for a demo' button automatically.",
+  "_howto": "Drives the Stories and Ideas sections of the homepage. To add an item, copy an entry and edit it. Idea groups: 'Find pipeline', 'Move deals', 'Help buyers buy', 'Job search'. Every idea card gets an 'Email me for a demo' button automatically. 'quarters' drives the quota chart (target and actual invoiced sales, Southwest territory).",
+  "quarters": [
+    {
+      "label": "Q3 2025",
+      "target": 417703,
+      "actual": 879151
+    },
+    {
+      "label": "Q4 2025",
+      "target": 304161,
+      "actual": 436361
+    },
+    {
+      "label": "Q1 2026",
+      "target": 385818,
+      "actual": 428028
+    },
+    {
+      "label": "Q2 2026",
+      "target": 516058,
+      "actual": 700521
+    }
+  ],
   "stories": [
     {
       "company": "Limbs & Things",
       "title": "Largest single sale in territory history",
       "situation": "A multi-department simulation purchase with medical education directors, simulation leads and C-suite administrators all involved.",
       "action": "Mapped what each stakeholder needed, tied the proposal to their clinical-education goals, and timed it to their budget cycle.",
-      "result": "Closed the largest order the territory had seen. Finished 2025 at 142% of quota ($2.03M on $1.43M)."
+      "result": "Closed the largest order the territory had seen, inside a run of four straight quarters over quota."
     },
     {
       "company": "Second Order Effects",
