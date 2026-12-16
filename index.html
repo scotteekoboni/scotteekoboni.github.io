@@ -47,7 +47,7 @@
   </div>
 
   <div class="stats">
-    <div class="stat"><b>151%</b><span>of quota across my four quarters ($2.44M on $1.62M)</span></div>
+    <div class="stat"><b>152%</b><span>of quota across my four quarters ($2.47M on $1.62M)</span></div>
     <div class="stat"><b>$58K / yr</b><span>in vendor contracts my app replaced</span></div>
     <div class="stat"><b>27%</b><span>of annual pipeline from trade shows I chose and worked</span></div>
   </div>
@@ -127,16 +127,16 @@
     <details class="qtable"><summary>Show the numbers</summary>
       <table><thead><tr><th>Quarter</th><th>Target</th><th>Actual</th><th>Attainment</th></tr></thead><tbody id="qrows"></tbody></table>
     </details>
-    <figcaption>Invoiced sales against quarterly target, Southwest territory, Limbs &amp; Things. Source: quarterly bonus confirmation letters.</figcaption>
+    <figcaption>Invoiced sales against quarterly target, Southwest territory, Limbs &amp; Things.</figcaption>
   </figure>
 
   <div class="stories" id="storyGrid"></div>
 </div></section>
 
 <section id="ideas" class="alt"><div class="wrap">
-  <div class="kicker">Ideas pipeline</div>
-  <h2 id="ideaCount">What I'd build next</h2>
-  <p class="section-lede">The bar for each idea: it has to do something a plain AI chat can't. It runs on a schedule, remembers state, connects to your systems, or gives the buyer something to use themselves.</p>
+  <div class="kicker">Next builds</div>
+  <h2 id="ideaCount">Tools designed and ready to build</h2>
+  <p class="section-lede">Each one is designed down to the screen, with fictional data. The bar: it has to do something a plain AI chat can't. It runs on a schedule, remembers state, connects to your systems, or gives the buyer something to use. Tap any screen to see it full size.</p>
   <div id="ideaGroups"></div>
 </div></section>
 
@@ -149,7 +149,7 @@
       <p>Every product I've sold was new to the buyer, so every sale started with teaching. Building tools comes from the same habit: learn how something works, then find where it saves a team time and money.</p>
     </div>
     <ol class="timeline">
-      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 151% of quota over four quarters · built BadgeScan and the grant tracker</span></li>
+      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 152% of quota over four quarters · built BadgeScan and the grant tracker</span></li>
       <li><b>Business Development Engineer, Second Order Effects</b><span>2023–2025 · $2.4M+ revenue, $2.1M in renewals</span></li>
       <li><b>Territory Manager, Venus Concept</b><span>2022 · 200%+ of weekly quota</span></li>
       <li><b>Associate Sales Consultant, Nerves &amp; Bones</b><span>2021–2022 · opened Virginia, $1M+ account</span></li>
@@ -196,7 +196,7 @@ document.addEventListener('click', e => {
     document.getElementById('quotaTotal').textContent = `${Math.round(100 * tA / tT)}% overall · $${(tA/1e6).toFixed(2)}M on $${(tT/1e6).toFixed(2)}M`;
     const chart = document.getElementById('qchart');
     chart.setAttribute('aria-label', 'Quota attainment: ' + q.map(r => `${r.label} ${pct(r)}%`).join(', '));
-    chart.innerHTML = `<div class="qline" style="bottom:${scale(100)}"></div>` + q.map(r => `
+    chart.innerHTML = `<div class="qline" style="bottom:calc(28px + (100% - 28px) * ${(100/(max*1.15)).toFixed(4)})"></div>` + q.map(r => `
       <div class="qcol" tabindex="0">
         <div class="qbar" style="height:${scale(pct(r))}"><b>${pct(r)}%</b></div>
         <div class="qtip">${esc(r.label)}: ${k(r.actual)} on ${k(r.target)} target</div>
@@ -216,22 +216,20 @@ document.addEventListener('click', e => {
         </dl>
       </article>`).join('');
 
-    const groups = [...new Set(data.ideas.map(i => i.group))];
     document.getElementById('ideaCount').textContent =
-      `${data.ideas.length} tools I'd build next, in ${groups.length} areas`;
-    document.getElementById('ideaGroups').innerHTML = groups.map(g => `
-      <div class="idea-group">
-        <h3 class="group-title">${esc(g)}</h3>
-        <div class="ideas">${data.ideas.filter(i => i.group === g).map(i => `
+      `${data.ideas.length} tools designed and ready to build`;
+    document.getElementById('ideaGroups').innerHTML = `<div class="ideas">${data.ideas.map(i => `
           <article class="idea">
+            <a class="shot-link" href="tools/concepts/#${slug(i.name)}" data-track="concept-${slug(i.name)}" aria-label="Open the ${esc(i.name)} screen full size">
+              <img src="assets/img/concepts/${slug(i.name)}.jpg" alt="Concept screen: ${esc(i.name)}" width="1200" height="700" loading="lazy">
+            </a>
+            <span class="kind">${esc(i.group)}</span>
             <h4>${esc(i.name)}</h4>
             <p class="prob">${esc(i.problem)}</p>
             <p>${esc(i.how)}</p>
             <div class="why"><b>Why not just a chat:</b> ${esc(i.edge)}</div>
             <a class="demo-link" href="mailto:scottguido55@gmail.com?subject=${encodeURIComponent('Demo request: ' + i.name)}" data-track="demo-request-${slug(i.name)}">Email me for a demo →</a>
-          </article>`).join('')}
-        </div>
-      </div>`).join('');
+          </article>`).join('')}</div>`;
   } catch (e) {
     document.getElementById('ideaGroups').innerHTML = '<p>Ideas could not load. Please refresh.</p>';
   }
