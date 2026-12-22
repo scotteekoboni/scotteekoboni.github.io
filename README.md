@@ -7,18 +7,18 @@ Live at **https://scotteekoboni.github.io**.
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | Portfolio homepage: hero, two tool case studies (BadgeScan, grant tracker), sales stories, ideas, about, contact |
-| `data/projects.json` | **The growing list.** Sales stories and ideas shown on the homepage come from this file |
+| `index.html` | Portfolio homepage: hero, three tool case studies (BadgeScan, grant tracker, usage agent), five more tools, sales stories, about, contact |
+| `data/projects.json` | **The growing list.** Sales stories and the five tools shown on the homepage come from this file |
 | `tools/lead-capture/` | BadgeScan live demo: Claude reads a conference badge photo and leads are routed and exported by territory |
-| `tools/concepts/` | Concept screens for each idea (fictional data). Screenshots of them live in `assets/img/concepts/` |
+| `tools/sales-kit/` | Working versions of the other tools, with sample data. Runs in the browser; each tool takes CSV data. The usage agent there is a recreation with made-up accounts |
 | `assets/` | Styles and screenshots |
 | `squatDeploy/`, `legacy/` | Earlier projects (2020) |
 
-## Add a new idea or tool
+## Add a new tool or story
 
 Edit `data/projects.json`:
 
-- **New idea:** copy an entry in `"ideas"` (name, tagline, when, problem, three steps, outcome). Add its screen as a `<section class="shot" id="<slug-of-name>">` in `tools/concepts/index.html` and a screenshot at `assets/img/concepts/<slug-of-name>.jpg` (1000x620). The count and the "Email me for a demo" button update automatically.
+- **New tool:** build it in `tools/sales-kit/tools.js`, copy an entry in `"tools"` (name, tagline, when, problem, three steps, outcome), and save a 1000x620 screenshot at `assets/img/tools/<slug-of-name>.jpg`. The number and the "Email me for a demo" button are added automatically.
 - **New story:** copy an entry in `"stories"` (company, title, situation, action, result).
 
 Commit to `master` and GitHub Pages republishes in about a minute.

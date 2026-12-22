@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales tools · Scott Guidoboni</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#0f172a;--ink2:#334155;--mut:#64748b;--line:#e2e8f0;--bg2:#f6f8fa;--brand:#0f766e;--soft:#f0fdfa;--amber:#b45309;--amberbg:#fffbeb;--red:#b91c1c;--redbg:#fef2f2;--green:#166534;--greenbg:#dcfce7}
+*{box-sizing:border-box}
+body{margin:0;background:#e2e8f0;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.page-note{max-width:1000px;margin:24px auto;padding:0 10px;color:var(--ink2)}
+.shot{width:1000px;max-width:100%;height:620px;margin:20px auto;padding:26px;position:relative;background:linear-gradient(135deg,#ccfbf1,#f1f5f9 55%,#e0f2fe)}
+.win{height:100%;background:#fff;border-radius:16px;box-shadow:0 20px 50px rgba(15,23,42,.18);overflow:hidden;display:flex;flex-direction:column}
+.bar{height:48px;display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid var(--line);background:#fbfcfd;flex:none}
+.dots i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;background:#cbd5e1}
+.bar b{font-size:16px}.bar .right{margin-left:auto}
+.body{flex:1;display:flex;min-height:0}
+.main{flex:1;padding:22px 26px;overflow:hidden}
+.side{width:340px;border-left:1px solid var(--line);background:var(--bg2);padding:22px;overflow:hidden}
+h1{font-size:25px;margin:0 0 4px;letter-spacing:-.4px}
+.sub{color:var(--mut);font-size:15px;margin-bottom:16px}
+.pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:#f1f5f9;color:#475569;white-space:nowrap}
+.pill.g{background:var(--greenbg);color:var(--green)}.pill.a{background:var(--amberbg);color:var(--amber)}.pill.r{background:var(--redbg);color:var(--red)}.pill.t{background:var(--soft);color:var(--brand)}
+.btn{display:inline-block;font-size:15px;font-weight:700;padding:9px 15px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.btn.p{background:var(--brand);border-color:var(--brand);color:#fff}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n{text-align:right;font-variant-numeric:tabular-nums}th.n{text-align:right}
+tr.sel td{background:var(--soft)}
+.small{font-size:14px;color:var(--mut)}
+.email{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:15px}
+.email .hdr{font-size:13px;color:var(--mut);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}
+.email p{margin:0 0 9px}
+.ai{font-size:12px;font-weight:800;color:var(--brand);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.row{display:flex;gap:14px}.col{flex:1}
+.kpis{display:flex;gap:12px;margin-bottom:16px}.kpi{flex:1;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.kpi b{display:block;font-size:26px}.kpi span{font-size:14px;color:var(--mut)}
+.item{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}
+.ico{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-size:20px;flex:none;background:var(--soft)}
+.gantt{display:grid;grid-template-columns:250px repeat(12,1fr);align-items:center}
+.gantt .m{color:var(--mut);text-align:center;padding:6px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:13px}
+.gantt .nm{padding:9px 0;border-bottom:1px solid var(--line);font-weight:600}
+.gantt .cell{height:46px;border-bottom:1px solid var(--line);position:relative;grid-column:span 12}
+.wb{position:absolute;top:15px;height:16px;border-radius:4px;background:#99f6e4}.wb.hot{background:var(--brand)}
+.today{position:absolute;top:0;bottom:0;width:2px;background:#f59e0b}
+
+.gantt .cell{overflow:hidden}
+button,.btn{font-family:inherit;cursor:pointer;color:var(--ink);text-decoration:none}.btn.p{color:#fff}
+nav{max-width:1000px;margin:20px auto 0;padding:0 10px;display:flex;flex-wrap:wrap;gap:8px}
+nav a{font-size:14px;font-weight:700;padding:7px 12px;border-radius:999px;background:#fff;color:var(--ink2);text-decoration:none}nav a.on{background:var(--ink);color:#fff}
+tbody tr[data-i]{cursor:pointer}tbody tr[data-i]:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.main,.side{overflow:auto}
+.email{white-space:pre-wrap}.email .hdr{white-space:normal}
+.f{margin:0 0 20px}.f label{display:flex;justify-content:space-between;font-size:15px;font-weight:600}.f input{width:100%;accent-color:var(--brand);margin-top:8px}
+dialog{border:0;border-radius:16px;padding:24px;width:min(760px,94vw);box-shadow:0 20px 60px rgba(15,23,42,.35);font:inherit;color:var(--ink)}
+dialog h2{margin:0 0 6px}dialog textarea{width:100%;height:130px;font:13px/1.5 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:10px;padding:10px}
+dialog label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+.meter{height:9px;width:130px;background:#e2e8f0;border-radius:5px;overflow:hidden;margin-bottom:4px}.meter i{display:block;height:100%;background:var(--brand)}.meter i.hi{background:#f59e0b}
+@media(max-width:800px){.shot{height:auto;padding:12px}.win{height:auto}.bar{height:auto;flex-wrap:wrap;padding:10px 14px}.body{flex-direction:column}.main{padding:16px;width:auto!important;border:0!important}.side{width:auto;border-left:0;border-top:1px solid var(--line)}.main table,.gantt{min-width:640px}}
+@media print{body{background:#fff}nav,.page-note,.bar .right,.shot:not(.on){display:none!important}.shot{padding:0;background:none;height:auto}.win{box-shadow:none}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<p class="page-note">Working tools with made-up sample data. Use <b>Your data</b> to paste or upload your own; it stays in this browser.</p>
+<section class="shot on" id="stage"></section>
+<dialog id="dlg"></dialog>
+<script src="tools.js"></script>
+</body>
+</html>

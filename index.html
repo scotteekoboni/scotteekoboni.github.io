@@ -22,7 +22,6 @@
   <ul>
     <li><a href="#built" data-track="nav-built">Tools</a></li>
     <li><a href="#stories" data-track="nav-stories">Stories</a></li>
-    <li><a href="#ideas" data-track="nav-ideas">Ideas</a></li>
     <li><a href="#about" data-track="nav-about">About</a></li>
   </ul>
   <a class="btn sm dark cta" href="#contact" data-track="nav-contact">Get in touch</a>
@@ -55,8 +54,8 @@
 
 <section id="built" class="alt"><div class="wrap">
   <div class="kicker">Tools I've built</div>
-  <h2>Built in the field, adopted by the team</h2>
-  <p class="section-lede">Both started as a slow step in my own sales process at Limbs &amp; Things (medical simulation). Both were rolled out to the whole sales team.</p>
+  <h2>Built to fix real sales problems</h2>
+  <p class="section-lede">The first three came out of my own sales work at Limbs &amp; Things (medical simulation). The sales team adopted the first two.</p>
 
   <!-- Case study 1 -->
   <article class="case" id="case-study">
@@ -110,6 +109,31 @@
       <a class="btn primary" href="mailto:scottguido55@gmail.com?subject=Demo%20request%3A%20Grant%20%26%20Funding%20Tracker" data-track="demo-request-grant-tracker">Email me for a demo</a>
     </div>
   </article>
+
+  <!-- Case study 3 -->
+  <article class="case" id="usage-agent">
+    <div class="case-head">
+      <h3>3. Usage &amp; Expansion Agent</h3>
+      <span class="status s-live">Built</span>
+    </div>
+    <div class="psr">
+      <div class="card"><span class="tag p">Problem</span>
+        <p>Training equipment wears out with use. Across 500+ accounts, there was no easy way to see who was due to reorder or had outgrown what they owned.</p></div>
+      <div class="card"><span class="tag s">Built</span>
+        <p>An AI agent that estimates how much each account has used its products, from purchase history, student numbers and class schedules.</p></div>
+      <div class="card"><span class="tag r">Result</span>
+        <p><b>Flagged reorder and expansion opportunities</b> in my book. About half of my sales came from existing customers.</p></div>
+    </div>
+    <figure class="case-shot"><img src="assets/img/tools/usage-expansion-agent.jpg" alt="Usage and Expansion Agent: accounts with estimated product use, reorder and expansion flags, and a drafted email" width="1000" height="620" loading="lazy">
+      <figcaption>Recreated with made-up accounts.</figcaption></figure>
+    <div class="cs-foot">
+      <p><b>Want to see it?</b> I'll walk you through it live.</p>
+      <a class="btn primary" href="mailto:scottguido55@gmail.com?subject=Demo%20request%3A%20Usage%20%26%20Expansion%20Agent" data-track="demo-request-usage-expansion-agent">Email me for a demo</a>
+    </div>
+  </article>
+
+  <p class="more-tools">I also built these five working tools for problems I kept running into in the field. Screens show made-up data.</p>
+  <div id="toolList"></div>
 </div></section>
 
 <section id="stories"><div class="wrap">
@@ -133,13 +157,6 @@
   <div class="stories" id="storyGrid"></div>
 </div></section>
 
-<section id="ideas" class="alt"><div class="wrap">
-  <div class="kicker">Next builds</div>
-  <h2 id="ideaCount">Tools I'd build next</h2>
-  <p class="section-lede">Each one fixes a problem I ran into in the field. Once set up, each runs on its own: on a schedule, inside the CRM and email the team already uses. The screens are designs with made-up data.</p>
-  <div id="ideaGroups"></div>
-</div></section>
-
 <section id="about"><div class="wrap">
   <div class="about">
     <div>
@@ -149,7 +166,7 @@
       <p>Every product I've sold was new to the buyer, so every sale started with teaching. Building tools comes from the same habit: learn how something works, then find where it saves a team time and money.</p>
     </div>
     <ol class="timeline">
-      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 152% of quota over four quarters · built BadgeScan and the grant tracker</span></li>
+      <li><b>Regional Account Manager, Limbs &amp; Things</b><span>2025–2026 · 152% of quota over four quarters · built BadgeScan, the grant tracker and the usage agent</span></li>
       <li><b>Business Development Engineer, Second Order Effects</b><span>2023–2025 · $2.4M+ revenue, $2.1M in renewals</span></li>
       <li><b>Territory Manager, Venus Concept</b><span>2022 · 200%+ of weekly quota</span></li>
       <li><b>Associate Sales Consultant, Nerves &amp; Bones</b><span>2021–2022 · opened Virginia, $1M+ account</span></li>
@@ -216,26 +233,25 @@ document.addEventListener('click', e => {
         </dl>
       </article>`).join('');
 
-    document.getElementById('ideaCount').textContent = `${data.ideas.length} tools I'd build next`;
-    document.getElementById('ideaGroups').innerHTML = data.ideas.map((i, n) => `
+    document.getElementById('toolList').innerHTML = data.tools.map((i, n) => `
       <article class="build">
-        <a class="build-shot" href="tools/concepts/#${slug(i.name)}" data-track="concept-${slug(i.name)}" aria-label="Open the ${esc(i.name)} screen full size">
-          <img src="assets/img/concepts/${slug(i.name)}.jpg" alt="Screen design: ${esc(i.name)}" width="1000" height="620" loading="lazy">
-        </a>
+        <div class="build-shot">
+          <img src="assets/img/tools/${slug(i.name)}.jpg" alt="${esc(i.name)} screen" width="1000" height="620" loading="lazy">
+        </div>
         <div class="build-text">
-          <div class="build-top"><span class="build-num">${n + 1}</span><span class="pill">${esc(i.when)}</span></div>
+          <div class="build-top"><span class="build-num">${n + 4}</span><span class="pill">${esc(i.when)}</span></div>
           <h3>${esc(i.name)}</h3>
           <p class="build-tag">${esc(i.tagline)}</p>
           <p class="build-label">The problem</p>
           <p>${esc(i.problem)}</p>
           <p class="build-label">How it works</p>
           <ol>${i.steps.map(st => `<li>${esc(st)}</li>`).join('')}</ol>
-          <p class="build-out"><b>Result:</b> ${esc(i.outcome)}</p>
+          <p class="build-out"><b>What you get:</b> ${esc(i.outcome)}</p>
           <a class="demo-link" href="mailto:scottguido55@gmail.com?subject=${encodeURIComponent('Demo request: ' + i.name)}" data-track="demo-request-${slug(i.name)}">Email me for a demo →</a>
         </div>
       </article>`).join('');
   } catch (e) {
-    document.getElementById('ideaGroups').innerHTML = '<p>Ideas could not load. Please refresh.</p>';
+    document.getElementById('toolList').innerHTML = '<p>Tools could not load. Please refresh.</p>';
   }
 })();
 </script>

@@ -1,5 +1,5 @@
 {
-  "_howto": "Drives the quota chart, Stories and Next builds sections. To add an idea, copy an entry in 'ideas' (name, tagline, when, problem, steps[3], outcome) and add a matching screen to tools/concepts/index.html plus a screenshot at assets/img/concepts/<slug-of-name>.jpg.",
+  "_howto": "Drives the quota chart, Stories and the tools listed after the case studies. 'tools' is for things that are built and working. To add one: build it in tools/sales-kit/tools.js, copy an entry here (name, when, tagline, problem, steps[3], outcome), and save a screenshot at assets/img/tools/<slug-of-name>.jpg.",
   "quarters": [
     {
       "label": "Q3 2025",
@@ -45,64 +45,52 @@
       "result": "Won a $1M+ annual account and ranked top 5 in company sales for six months running."
     }
   ],
-  "ideas": [
+  "tools": [
     {
       "name": "Pre-Show Meeting Planner",
-      "tagline": "Books your best meetings before the conference starts.",
-      "when": "Two weeks before each show",
+      "tagline": "Finds your best meetings before the conference starts.",
+      "when": "Two weeks before a show",
       "problem": "At a big conference, most conversations happen with whoever walks past the booth. The buyers who matter most are often there too, but nobody knew to book time with them.",
       "steps": [
-        "Load the conference attendee list.",
-        "It checks every name against your CRM and ranks them: open deals first, then target accounts with no contact yet.",
-        "It writes a personal meeting invite for each top contact. You review and send."
+        "Load the conference attendee list and your CRM accounts.",
+        "It matches every name and ranks them: open deals, then customers, then target accounts.",
+        "It drafts a meeting invite for each one. You review and send."
       ],
-      "outcome": "You arrive with meetings booked with the people most likely to buy, instead of hoping they stop by."
+      "outcome": "Meetings booked with the people most likely to buy, before you land."
     },
     {
       "name": "Trade Show Scorecard",
-      "tagline": "Shows which conferences actually turned into revenue.",
-      "when": "Updates monthly",
+      "tagline": "Shows which conferences turned into revenue.",
+      "when": "After each show season",
       "problem": "Companies spend tens of thousands of dollars per show, but nobody connects the badge scans to deals that close months later. So the same shows get booked every year out of habit.",
       "steps": [
-        "Pulls every lead captured at each show (from BadgeScan).",
-        "Follows those contacts in the CRM for 12 months: meetings, deals, closed revenue.",
-        "Ranks shows by revenue per dollar spent and recommends which to keep, cut or try."
+        "Load show costs, badge scans and closed deals.",
+        "It credits each deal to the show where you first met the company, if it closed within 12 months.",
+        "It ranks shows by revenue per dollar spent and says which to keep, scale back or cut."
       ],
       "outcome": "Next year's trade-show budget is set by results, not habit."
     },
     {
       "name": "Budget-Cycle Radar",
       "tagline": "Tells you when each customer decides next year's budget, so you pitch before the money is spoken for.",
-      "when": "Every Monday",
+      "when": "Weekly check",
       "problem": "Hospitals and schools set spending once a year, months before their fiscal year starts. Pitch after that window and even a buyer who loves you has to wait a year.",
       "steps": [
-        "Stores each account's fiscal year and budget-request deadline.",
-        "Every Monday it flags the accounts whose budget window is open now.",
-        "Tells you exactly what to do: who to call, what they need to submit, and by when."
+        "Load each account's fiscal year start and how early budget requests are due.",
+        "It works out every deadline and shows which windows are open today.",
+        "It tells you who to call next, about which proposal, and by what date."
       ],
       "outcome": "Deals make it into the budget on time instead of slipping a year."
-    },
-    {
-      "name": "Buying-Signal Alerts",
-      "tagline": "Watches your accounts for news that means they may be ready to buy.",
-      "when": "Every morning",
-      "problem": "A new department head, a new building, a grant award: each is a perfect reason to call. Reps rarely see them in time, because nobody can check 60 accounts every day.",
-      "steps": [
-        "Every morning it checks news, job posts, grant awards and leadership changes for your target accounts.",
-        "Keeps only the signals that matter for what you sell.",
-        "Drafts a short email that mentions the news and saves it to your drafts."
-      ],
-      "outcome": "Outreach with a real reason behind it, sent the week the news breaks."
     },
     {
       "name": "Lost-Deal Win-Back",
       "tagline": "Finds old lost deals that are worth reopening now.",
       "when": "Every quarter",
-      "problem": "Most lost deals aren't lost to a competitor. The timing was wrong: no budget, the wrong person, a bad quarter. Months later things change, but nobody goes back to look.",
+      "problem": "Many deals are lost on timing: no budget, the wrong person, a bad quarter. Months later things change, but nobody goes back to look.",
       "steps": [
-        "Reviews deals lost 6 to 24 months ago and why each was lost.",
-        "Checks what has changed since: new budget year, new leader, grant awarded, competitor contract ending.",
-        "Lists the deals worth reopening, with a drafted note for each."
+        "Load your lost deals and log account news as you hear it: a new leader, a new budget year, a contract ending.",
+        "It finds deals lost 6 to 24 months ago where something has changed since.",
+        "It ranks them by value and drafts a note for each."
       ],
       "outcome": "New pipeline from accounts that already know you."
     },
@@ -113,8 +101,8 @@
       "problem": "Your contact may love the product, but finance makes the call, and finance doesn't trust a vendor's spreadsheet.",
       "steps": [
         "Send the buyer a link.",
-        "They enter their own numbers (staff, hours, costs) and watch the payback chart update.",
-        "One click makes a one-page PDF they can forward to finance."
+        "They enter their own numbers and watch the payback chart update.",
+        "They save it as a PDF to forward to finance."
       ],
       "outcome": "Your champion walks into the budget meeting with numbers they own."
     }

@@ -209,7 +209,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 .shot-link:hover img{transform:scale(1.02)}
 @media (max-width:600px){ .shot-link{margin:-16px -16px 6px} }
 
-/* next builds */
+/* agent screenshot and tool list */
+.case-shot{margin:24px auto 0;max-width:820px}.case-shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}.case-shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.more-tools{font-size:18px;color:var(--ink-2);margin:44px 0 20px;max-width:68ch}
 .build{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);margin-bottom:28px}
 .build-shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#e2e8f0}
 .build-shot img{width:100%;height:auto}
