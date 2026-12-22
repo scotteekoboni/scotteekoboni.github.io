@@ -132,7 +132,6 @@
     </div>
   </article>
 
-  <p class="more-tools">I also built these five working tools for problems I kept running into in the field. Screens show made-up data.</p>
   <div id="toolList"></div>
 </div></section>
 
@@ -239,8 +238,8 @@ document.addEventListener('click', e => {
           <img src="assets/img/tools/${slug(i.name)}.jpg" alt="${esc(i.name)} screen" width="1000" height="620" loading="lazy">
         </div>
         <div class="build-text">
-          <div class="build-top"><span class="build-num">${n + 4}</span><span class="pill">${esc(i.when)}</span></div>
-          <h3>${esc(i.name)}</h3>
+          <div class="build-top"><span class="pill">${esc(i.when)}</span></div>
+          <h3>${n + 4}. ${esc(i.name)}</h3>
           <p class="build-tag">${esc(i.tagline)}</p>
           <p class="build-label">The problem</p>
           <p>${esc(i.problem)}</p>
